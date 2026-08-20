@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深度聊天價值觀卡牌</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="deep-talk">
+
+  <header class="deep-talk-masthead">
+    <div class="deep-talk-masthead__eyebrow">DEEP TALK CARDS</div>
+    <h1 class="deep-talk-masthead__title">深度聊天價值觀卡牌</h1>
+    <p class="deep-talk-masthead__subtitle" id="subtitle">4 大面向 · 115 道開放式問句 · 抽一張，慢慢聊。</p>
+  </header>
+
+  <svg class="deep-talk-icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="icon-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 2.1 5.9L20 10l-5.9 2.1L12 18l-2.1-5.9L4 10l5.9-2.1Z"></path><circle cx="12" cy="10" r="9"></circle><path d="M3 21c4-2 14-2 18 0"></path></symbol>
+      <symbol id="icon-memory" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M18.5 17.5A9 9 0 1 1 15 3a7 7 0 0 0 3.5 14.5Z"></path><path d="m9 7 .7 2.3L12 10l-2.3.7L9 13l-.7-2.3L6 10l2.3-.7ZM17 5l2-2M19 8h3"></path></symbol>
+      <symbol id="icon-growth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V9M12 17c-5-1-7-4-6-8 4 1 6 3 6 8Zm0-5c1-5 4-7 8-7-1 4-3 6-8 7Z"></path><path d="m12 3 .5 1.5L14 5l-1.5.5L12 7l-.5-1.5L10 5l1.5-.5Z"></path></symbol>
+      <symbol id="icon-identity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c5 3 7 7 7 10s-2 7-7 10c-5-3-7-7-7-10s2-7 7-10Z"></path><path d="M8 12c2-3 6-3 8 0-2 3-6 3-8 0Z"></path><circle cx="12" cy="12" r="1.5"></circle></symbol>
+      <symbol id="icon-relationship" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c4-7 8-7 9 0s5 7 9 0c-4-7-8-7-9 0s-5 7-9 0Z"></path><path d="m12 9 .7 2.3L15 12l-2.3.7L12 15l-.7-2.3L9 12l2.3-.7Z"></path></symbol>
+      <symbol id="icon-fear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 5 8l2 10 5 4 5-4 2-10Z"></path><path d="m12 4-2 6 3 2-2 7M5 8l5 2M19 8l-6 4"></path></symbol>
+      <symbol id="icon-work" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"></circle><path d="m12 3 1.8 7.2L21 12l-7.2 1.8L12 21l-1.8-7.2L3 12l7.2-1.8Z"></path><circle cx="12" cy="12" r="2"></circle></symbol>
+      <symbol id="icon-family" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19c2-6 5-9 8-15 3 6 6 9 8 15"></path><path d="M7 15c3-1 7-1 10 0M9 19c1-3 5-3 6 0M12 4V2"></path></symbol>
+      <symbol id="icon-forgiveness" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8c4 0 7 2 9 6 2-4 5-6 9-6-1 7-4 11-9 11S4 15 3 8Z"></path><path d="M12 14V6m0 0-2 2m2-2 2 2"></path></symbol>
+      <symbol id="icon-regret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7c7-6 16 1 13 8-2 5-8 7-12 3"></path><path d="M5 3v4h4M8 15l4-7 4 7M8 15h8"></path><circle cx="5" cy="18" r="1"></circle></symbol>
+      <symbol id="icon-money" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c4 4 7 7 7 12a7 7 0 0 1-14 0c0-5 3-8 7-12Z"></path><path d="M8 13c2-3 6-3 8 0-2 3-6 3-8 0Z"></path><circle cx="12" cy="13" r="1"></circle></symbol>
+      <symbol id="icon-care" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16c4-2 7-1 9 4 2-5 5-6 9-4"></path><path d="M17 4a6 6 0 1 0 3 10 7 7 0 0 1-3-10Z"></path><path d="m7 5 .5 1.5L9 7l-1.5.5L7 9l-.5-1.5L5 7l1.5-.5Z"></path></symbol>
+      <symbol id="icon-belief" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"></circle><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-28 12 12)"></ellipse><path d="m18 3 .6 1.8 1.9.7-1.9.7L18 8l-.6-1.8-1.9-.7 1.9-.7Z"></path></symbol>
+      <symbol id="icon-meaning" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0 0 20c-3-3-3-7 0-10s3-7 0-10Z"></path><path d="M12 2a10 10 0 0 1 0 20"></path><circle cx="12" cy="7" r="1"></circle><circle cx="12" cy="17" r="1"></circle></symbol>
+    </defs>
+  </svg>
+
+  <div class="card-table">
+    <div class="card-table__inlay"></div>
+
+    <div class="flip-card" id="flipCard" role="button" tabindex="0" aria-label="翻牌">
+      <div class="flip-card__inner" id="flipCardInner">
+        <div class="flip-card__face flip-card__face--front" id="faceFront"></div>
+        <div class="flip-card__face flip-card__face--back" id="faceBack"></div>
+      </div>
+    </div>
+
+    <button type="button" class="action-button action-button--primary" id="drawButton">抽下一張</button>
+  </div>
+
+  <p class="deep-talk__draw-count draw-count" id="drawCount">
+    <span class="draw-count__label" id="progress"></span>
+    <button type="button" class="draw-count__log-link" id="logLink" aria-label="查看抽選紀錄">抽選紀錄</button>
+  </p>
+
+  <nav class="category-filter" aria-label="選擇聊天層面" id="categoryFilter"></nav>
+
+  <div class="draw-log" id="drawLog" role="dialog" aria-modal="true" aria-label="抽選紀錄" hidden>
+    <div class="draw-log__scrim" id="drawLogScrim"></div>
+    <section class="draw-log__panel">
+      <header class="draw-log__header">
+        <div class="draw-log__heading">
+          <h2 class="draw-log__title">抽選紀錄</h2>
+          <p class="draw-log__count" id="logCount"></p>
+        </div>
+        <button type="button" class="draw-log__close" id="drawLogClose" aria-label="關閉">✕</button>
+      </header>
+      <div class="draw-log__body" id="drawLogBody"></div>
+      <footer class="draw-log__footer">
+        <button type="button" class="draw-log__clear" id="drawLogClear">清空紀錄</button>
+        <button type="button" class="draw-log__done" id="drawLogDone">關閉</button>
+      </footer>
+    </section>
+  </div>
+
+</div>
+
+<script src="deck.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
